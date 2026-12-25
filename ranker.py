@@ -58,9 +58,9 @@ def rank_user_behavior(report, facial_expression_score, strictness=1, abnormal_t
     
     # Eye Contact
     
-    eye_score = (5 if eye_contact_breaks >= 9 else
+    eye_score = (1 if eye_contact_breaks >= 9 else
                  3 if eye_contact_breaks >= 5 and eye_contact_breaks < 9 else
-                 1 if eye_contact_breaks < 5 else 0)
+                 5 if eye_contact_breaks < 5)
 
     #Gestures
     fitget_metric = mouth_touches + nose_touches + eye_touches + ear_touches + neck_touches
